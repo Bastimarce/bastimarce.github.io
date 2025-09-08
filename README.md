@@ -6,7 +6,7 @@
     body {
       font-family: 'Roboto', sans-serif;
       text-align: center;
-      background-color: #f2f2f2;
+      background-color: #FFFFFF;
       color: #333;
       margin: 0;
       padding: 0;
