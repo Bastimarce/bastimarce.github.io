@@ -6,7 +6,7 @@
     body {
       font-family: 'Roboto', sans-serif;
       text-align: center;
-      background-color: #f4f6f9;
+      background-color: #918E8E;
       color: #333;
     }
     .profile {
@@ -17,7 +17,7 @@
       width: 180px;
       height: 180px;
       object-fit: cover;
-      border: 3px solid #0078D7;
+      border: 3px solid #000000;
     }
     h1 {
       color: #0078D7;
