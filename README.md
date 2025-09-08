@@ -77,9 +77,8 @@
 
    <div class="projects">
     <h2>🚀 Proyectos Destacados</h2>
-
     <div class="project">
-      <img src="proyectos/sql-injection/captura.jpg" alt="Captura del proyecto SQL Injection">
+      <img src="proyectos/sql-injection/demostracion.jpg" alt="Captura del proyecto SQL Injection">
       <h3>SQL Injection en DVWA</h3>
       <p>
         Proyecto de seguridad informática donde identifiqué un campo vulnerable en DVWA
@@ -87,8 +86,6 @@
       </p>
       <div class="buttons">
         <a class="primary" href="https://drive.google.com/file/d/12Pab5FSbQkrphCmv_xcPfm5xjD8L6Ewb/view?usp=drive_link" target="_blank" rel="noopener">Ver evidencia</a>
-        <a href="proyectos/sql-injection/README.md" target="_blank" rel="noopener">Leer README</a>
-<a href="proyectos/sql-injection/Desafío_evaluado_-_SQL_Injection_Burrutia.pdf" target="_blank" rel="noopener">Descargar PDF</a>
       </div>
     </div>
 
