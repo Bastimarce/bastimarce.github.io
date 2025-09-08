@@ -78,7 +78,8 @@
    <div class="projects">
     <h2>🚀 Proyectos Destacados</h2>
     <div class="project">
-      <img src="proyectos/sql-injection/demostracion.jpg" alt="Captura del proyecto SQL Injection">
+      <img src="/proyectos
+/sql-injection/demostracion.img" alt="Captura del proyecto SQL Injection">
       <h3>SQL Injection en DVWA</h3>
       <p>
         Proyecto de seguridad informática donde identifiqué un campo vulnerable en DVWA
