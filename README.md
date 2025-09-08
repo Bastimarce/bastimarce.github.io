@@ -63,7 +63,7 @@
 <body>
   <div class="profile">
     <img src="img/foto.jpg" alt="Foto de perfil">
-    <h1>👋 Hola, soy Bastián Urrutia</h1>
+    <h1>Bastián Marcelo Urrutia Cancino</h1>
     <p>Titulado en <strong>Analista Programador</strong> en INACAP.<br>
     Me interesa la ciberseguridad, el desarrollo de software y la innovación tecnológica.</p>
 
