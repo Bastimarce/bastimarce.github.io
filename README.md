@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
@@ -43,10 +42,9 @@
 
     <h3>🌐 Conecta conmigo</h3>
     <div class="links">
-      <a href="https://linkedin.com/in/tu-perfil" target="_blank">LinkedIn</a>
-      <a href="https://github.com/tuusuario" target="_blank">GitHub</a>
-      <a href="https://youtube.com/tu-canal" target="_blank">YouTube</a>
-      <a href="mailto:tuemail@ejemplo.com">Email</a>
+      <a href="https://www.linkedin.com/in/bastian-urrutia/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/BastiMarce" target="_blank">GitHub</a>
+      <a href="mailto:bastimarce3@gmail.com">Email</a>
     </div>
   </div>
 </body>
