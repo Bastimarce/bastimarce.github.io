@@ -1,7 +1,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Portafolio - Bastián Urrutia</title>
+  <title>Mi portafolio</title>
   <style>
     body {
       font-family: 'Roboto', sans-serif;
