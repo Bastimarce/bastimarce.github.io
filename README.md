@@ -85,7 +85,7 @@
         y apliqué consultas maliciosas para evidenciar riesgos y proponer mitigaciones.
       </p>
       <div class="buttons">
-        <a class="primary" href="https://drive.google.com/file/d/12Pab5FSbQkrphCmv_xcPfm5xjD8L6Ewb/view?usp=drive_link" target="_blank" rel="noopener">Ver evidencia</a>
+        <a class="primary" href="https://drive.google.com/file/d/12Pab5FSbQkrphCmv_xcPfm5xjD8L6Ewb/view?usp=drive_link" target="_blank" rel="noopener">🔗Ver documento completo</a>
       </div>
     </div>
 
